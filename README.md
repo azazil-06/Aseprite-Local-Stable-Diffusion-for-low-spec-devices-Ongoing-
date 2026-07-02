@@ -3,7 +3,7 @@
 This is an ongoing project to integrate Stable Diffusion with Aseprite to generate pixel art directly in the editor.
 
 ## Current Status & Ongoing Work
-The integration works, but it's still a work in progress. It runs a local FastAPI server using `diffusers`, processes generation requests, and imports the result into Aseprite using a Lua script. 
+The integration kinda works, but it's still a work in progress. It runs a local FastAPI server using `diffusers`, processes generation requests, and imports the result into Aseprite using a Lua script. 
 
 Currently, it handles:
 - Text -> New Sprite
@@ -40,3 +40,5 @@ python app.py
 2. Copy `SD_Generate.lua` into that folder.
 3. In Aseprite, go to **File > Scripts > Rescan Scripts Folder**.
 4. Run the script via **File > Scripts > SD Generate**.
+
+
