@@ -1,0 +1,10 @@
+torch
+diffusers
+transformers
+accelerate
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+peft
+
